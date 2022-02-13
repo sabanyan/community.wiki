@@ -18,11 +18,18 @@ StreamCatは、[Docker](https://ja.wikipedia.org/wiki/Docker)上で動作するW
 
 ### 1. Dockerコンテナの取得と起動
 
-1. [`docker-compose.yml`](https://github.com/sabanyan/streamcat-cli/blob/master/docker-compose.yml)をダウンロードする
+1. [`streamcat.zip`](https://github.com/sabanyan/community/files/8054952/streamcat.zip)をダウンロードする
 
-2. `docker-compose.yml`と同じディレクトリで以下のコマンドを実行する(最新のStreamCatイメージがダウンロードされ、StreamCatサーバが起動する)
+2. 以下のコマンドを上から順に実行する
 
     ```sh
+    # 1. zipファイルを解凍する
+    unzip streamcat.zip
+
+    # 2. streamcatディレクトリに移動する
+    cd streamcat
+
+    # 3. StreamCatサーバを起動する (最新のStreamCatイメージがダウンロードされ、StreamCatサーバが起動する)
     docker-compose up -d
     ```
 
@@ -49,7 +56,7 @@ Webブラウザ(ChromeまたはFirefoxを推奨)で[`http://localhost:5000`](htt
 
 
 ## 4. アンインストール
-以下のコマンドを順番に実行して下さい
+以下のコマンドを上から順に実行して下さい
 ```sh
 # 1. Dockerコンテナの停止と削除
 docker-compose down
