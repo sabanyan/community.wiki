@@ -2,12 +2,11 @@
 
 StreamCatは、オープンソースとして公開するデータ分析プラットフォームです
 
-![streamcat_demo](https://user-images.githubusercontent.com/93304382/153734934-9f1dfdfc-b3ec-4dc7-829d-e52271576d21.gif)
-
+<img alt="streamcat_demo" src="https://user-images.githubusercontent.com/93304382/153734934-9f1dfdfc-b3ec-4dc7-829d-e52271576d21.gif" width="48%">
 
 ## 2. 動作環境
 
-StreamCatは、[Dockerコンテナ](https://www.winserver.ne.jp/column/docker-container/)として公開しています。
+StreamCatは、[Docker](https://ja.wikipedia.org/wiki/Docker)上で動作するWebアプリケーションです。動作にはDockerが必要です。
 
 |Windows|[Docker Desktop](https://www.docker.com/get-started)|
 |:-:|:-|
@@ -31,22 +30,22 @@ StreamCatは、[Dockerコンテナ](https://www.winserver.ne.jp/column/docker-co
 
 Webブラウザ(ChromeまたはFirefoxを推奨)で[`http://localhost:5000`](http://localhost:5000)にアクセスして、以下のログイン画面が表示されればインストール完了です。
 
-![streamcat_login](https://user-images.githubusercontent.com/93304382/153735599-dff7f036-77c6-4d97-a839-9f03c1b9086e.png)
+<img alt="streamcat_login" src="https://user-images.githubusercontent.com/93304382/153735599-dff7f036-77c6-4d97-a839-9f03c1b9086e.png" width="48%">
 
 ### 3. 利用開始
 
 ログイン画面から以下のアカウントでログインします。
 
-|ユーザーアカウント|admin@streamcat.io|
+|ユーザーアカウント|`admin@streamcat.io`|
 |:-|:-|
-|**パスワード**|adminpass0|
+|**パスワード**|`adminpass0`|
 
 初回ログイン時にはパスワードの変更を求められます。
 パスワードを変更してください。変更後のパスワードは次回以降のログイン時に必要なので忘れないようにして下さい。
 
 ### 3.4. 利用方法
 
-公式マニュアルを参照してください。
+公式マニュアルを準備中です
 
 
 ## 4. アンインストール
