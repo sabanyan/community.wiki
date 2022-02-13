@@ -20,7 +20,7 @@ StreamCatは、[Docker](https://ja.wikipedia.org/wiki/Docker)上で動作するW
 
 1. [`docker-compose.yml`](https://github.com/sabanyan/streamcat-cli/blob/master/docker-compose.yml)をダウンロードする
 
-2. `docker-compose.yml`と同じディレクトリで以下のコマンドを実行する(最新のStreamCatコンテナがダウンロードされ、StreamCatサーバが起動する)
+2. `docker-compose.yml`と同じディレクトリで以下のコマンドを実行する(最新のStreamCatイメージがダウンロードされ、StreamCatサーバが起動する)
 
     ```sh
     docker-compose up -d
@@ -56,6 +56,7 @@ docker-compose down
 
 # 2. Dockerイメージの削除
 docker rmi sabanyan/streamcat:latest
+docker rmi postgres:14-alpine
 
 # 3. Dokcer Volumeの削除
 docker volume rm sabanyan_files sabanyan_meta
