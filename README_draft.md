@@ -7,20 +7,12 @@ StreamCatは、オープンソースとして公開するデータ分析プラ�
 
 ## 2. 動作環境
 
-StreamCatは、[Dockerコンテナ](https://www.winserver.ne.jp/column/docker-container/)として公開しています
+StreamCatは、[Dockerコンテナ](https://www.winserver.ne.jp/column/docker-container/)として公開しています。
 
-#### Windows
-
-  - [Docker Desktop](https://www.docker.com/get-started)
-
-#### macOS
-
-  - [Docker Desktop](https://www.docker.com/get-started)
-
-#### Linux
-  
-  - Docker Engine
-  - Docker Compose
+|Windows|[Docker Desktop](https://www.docker.com/get-started)|
+|:-:|:-|
+|**macOS**|[**Docker Desktop**](https://www.docker.com/get-started)|
+|**Linux**| **Docker Engine**, **Docker Compose** |
 
 
 ## 3. インストール
@@ -39,12 +31,15 @@ StreamCatは、[Dockerコンテナ](https://www.winserver.ne.jp/column/docker-co
 
 Webブラウザ(ChromeまたはFirefoxを推奨)で[`http://localhost:5000`](http://localhost:5000)にアクセスして、以下のログイン画面が表示されればインストール完了です。
 
+![streamcat_login](https://user-images.githubusercontent.com/93304382/153735599-dff7f036-77c6-4d97-a839-9f03c1b9086e.png)
+
 ### 3. 利用開始
 
 ログイン画面から以下のアカウントでログインします。
 
-ユーザーアカウント : admin@streamcat.io
-パスワード         : adminpass0
+|ユーザーアカウント|admin@streamcat.io|
+|:-|:-|
+|**パスワード**|adminpass0|
 
 初回ログイン時にはパスワードの変更を求められます。
 パスワードを変更してください。変更後のパスワードは次回以降のログイン時に必要なので忘れないようにして下さい。
@@ -55,28 +50,18 @@ Webブラウザ(ChromeまたはFirefoxを推奨)で[`http://localhost:5000`](htt
 
 
 ## 4. アンインストール
+以下のコマンドを順番に実行して下さい
+```sh
+# 1. Dockerコンテナの停止と削除
+docker-compose down
 
-1. Dockerコンテナの停止と削除
+# 2. Dockerイメージの削除
+docker rmi sabanyan/streamcat:latest
 
-    ```sh
-    docker-compose down
-    ```
+# 3. Dokcer Volumeの削除
+docker volume rm sabanyan_files sabanyan_meta
 
-2. Dockerイメージの削除
-
-    ```sh
-    docker rmi sabanyan/streamcat:latest
-    ```
-
-3. Dokcer Volumeの削除
-
-    ```sh
-    docker volume rm sabanyan_files sabanyan_meta
-    ```
-
-4. docker-compose.ymlを削除する
-
-    ```sh
-    rm ./docker-compose.yml
-    ```
+# 4. docker-compose.ymlを削除する
+rm ./docker-compose.yml
+```
 
