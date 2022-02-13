@@ -59,7 +59,7 @@ docker rmi sabanyan/streamcat:latest
 docker rmi postgres:14-alpine
 
 # 3. Dokcer Volumeの削除
-docker volume rm sabanyan_files sabanyan_meta
+docker volume rm streamcat_files streamcat_meta
 
 # 4. docker-compose.ymlを削除する
 rm ./docker-compose.yml
