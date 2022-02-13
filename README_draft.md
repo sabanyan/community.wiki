@@ -1,0 +1,82 @@
+## 1. 概要
+
+StreamCatは、オープンソースとして公開するデータ分析プラットフォームです
+
+![streamcat_demo](https://user-images.githubusercontent.com/93304382/153734934-9f1dfdfc-b3ec-4dc7-829d-e52271576d21.gif)
+
+
+## 2. 動作環境
+
+StreamCatは、[Dockerコンテナ](https://www.winserver.ne.jp/column/docker-container/)として公開しています
+
+#### Windows
+
+  - [Docker Desktop](https://www.docker.com/get-started)
+
+#### macOS
+
+  - [Docker Desktop](https://www.docker.com/get-started)
+
+#### Linux
+  
+  - Docker Engine
+  - Docker Compose
+
+
+## 3. インストール
+
+### 1. Dockerコンテナの取得と起動
+
+1. [`docker-compose.yml`](https://github.com/sabanyan/streamcat-cli/blob/master/docker-compose.yml)をダウンロードする
+
+2. `docker-compose.yml`と同じディレクトリで以下のコマンドを実行する(最新のStreamCatコンテナがダウンロードされ、StreamCatサーバが起動する)
+
+    ```sh
+    docker-compose up -d
+    ```
+
+### 2. 起動確認
+
+Webブラウザ(ChromeまたはFirefoxを推奨)で[`http://localhost:5000`](http://localhost:5000)にアクセスして、以下のログイン画面が表示されればインストール完了です。
+
+### 3. 利用開始
+
+ログイン画面から以下のアカウントでログインします。
+
+ユーザーアカウント : admin@streamcat.io
+パスワード         : adminpass0
+
+初回ログイン時にはパスワードの変更を求められます。
+パスワードを変更してください。変更後のパスワードは次回以降のログイン時に必要なので忘れないようにして下さい。
+
+### 3.4. 利用方法
+
+公式マニュアルを参照してください。
+
+
+## 4. アンインストール
+
+1. Dockerコンテナの停止と削除
+
+    ```sh
+    docker-compose down
+    ```
+
+2. Dockerイメージの削除
+
+    ```sh
+    docker rmi sabanyan/streamcat:latest
+    ```
+
+3. Dokcer Volumeの削除
+
+    ```sh
+    docker volume rm sabanyan_files sabanyan_meta
+    ```
+
+4. docker-compose.ymlを削除する
+
+    ```sh
+    rm ./docker-compose.yml
+    ```
+
