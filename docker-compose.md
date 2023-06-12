@@ -1,7 +1,7 @@
 StreamCatのインストールで使用する`docker-compose.yml`ファイルです
 
 ### v3.3.2
-[streamcat.zip](https://github.com/sabanyan/community/files/11717526/streamcat.zip)
+[streamcat.zip](https://github.com/sabanyan/community/files/11717692/streamcat.zip)
 
 #### v3.3
 [streamcat.zip](https://github.com/sabanyan/community/files/10799071/streamcat.zip)
